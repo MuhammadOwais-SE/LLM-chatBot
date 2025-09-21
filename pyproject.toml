@@ -1,0 +1,26 @@
+[project]
+name = "fastapi-chatbot"
+version = "0.1.0"
+description = "A smart chatbot built with LLM model."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.116.2",
+    "langchain>=0.3.27",
+    "langchain-openai>=0.3.33",
+    "openai>=1.108.1",
+    "python-dotenv>=1.1.1",
+    "uvicorn[standard]>=0.36.0",
+]
+
+# install everything from pyproject.toml
+# uv sync  
+
+# add a new dependency
+# uv add fastapi  
+
+# remove a dependency
+# uv remove fastapi  
+
+# run a command inside the environment
+# uv run python main.py
